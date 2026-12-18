@@ -1,0 +1,283 @@
+{
+  "title": "macOS Energy Saver",
+  "description": "com.apple.MCX",
+  "properties": {
+    "SleepDisabled": {
+      "type": "boolean",
+      "title": "Sleep Disabled",
+      "default": false,
+      "description": "If true, disables sleep.",
+      "property_order": 5
+    },
+    "com.apple.EnergySaver.desktop.ACPower": {
+      "type": "object",
+      "title": "Desktop AC Power Settings",
+      "description": "Energy Saver settings for desktop computers on AC power.",
+      "property_order": 10,
+      "properties": {
+        "Display Sleep Timer": {
+          "type": "integer",
+          "title": "Display Sleep Timer",
+          "description": "The display sleep time in minutes. A value of 0 means never.",
+          "property_order": 5
+        },
+        "System Sleep Timer": {
+          "type": "integer",
+          "title": "System Sleep Timer",
+          "description": "System sleep time in minutes. A value of 0 means never.",
+          "property_order": 10
+        },
+        "Disk Sleep Timer": {
+          "type": "integer",
+          "title": "Disk(s) Sleep Timer",
+          "default": 10,
+          "description": "The disk sleep time in minutes. A value of 0 means never.",
+          "property_order": 15
+        },
+        "Wake on LAN": {
+          "type": "integer",
+          "title": "Wake on LAN",
+          "description": "If 1 (true), enables Wake for network access.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 20
+        },
+        "Wake On Modem Ring": {
+          "type": "integer",
+          "title": "Wake On Modem Ring",
+          "description": "If 1 (true), enables Wake for modem ring.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 25
+        },
+        "Automatic Restart On Power Loss": {
+          "type": "integer",
+          "title": "Start up Automatically After a Power Failure",
+          "description": "If 1 (true), enables automatic restart after a power failure.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 30
+        },
+        "Dynamic Power Step": {
+          "type": "integer",
+          "title": "Dynamic Power Step",
+          "description": "Enables dynamic power stepping. May not be available on all systems.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 35
+        },
+        "Reduce Processor Speed": {
+          "type": "integer",
+          "title": "Reduce Processor Speed",
+          "description": "Enables reduced processor speed. May not be available on all systems.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 40
+        }
+      }
+    },
+    "com.apple.EnergySaver.portable.BatteryPower": {
+      "type": "object",
+      "title": "Portable Battery Power Settings",
+      "description": "Energy Saver settings for laptops on battery power.",
+      "property_order": 15,
+      "properties": {
+        "Display Sleep Timer": {
+          "type": "integer",
+          "title": "Display Sleep Timer",
+          "description": "The display sleep time in minutes. A value of 0 means never.",
+          "property_order": 5
+        },
+        "System Sleep Timer": {
+          "type": "integer",
+          "title": "System Sleep Timer",
+          "description": "System sleep time in minutes. A value of 0 means never.",
+          "property_order": 10
+        },
+        "Disk Sleep Timer": {
+          "type": "integer",
+          "title": "Disk(s) Sleep Timer",
+          "default": 10,
+          "description": "The disk sleep time in minutes. A value of 0 means never.",
+          "property_order": 15
+        },
+        "Wake on LAN": {
+          "type": "integer",
+          "title": "Wake on LAN",
+          "description": "If 1 (true), enables Wake for network access.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 20
+        },
+        "Wake On Modem Ring": {
+          "type": "integer",
+          "title": "Wake On Modem Ring",
+          "description": "If 1 (true), enables Wake for modem ring.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 25
+        },
+        "Automatic Restart On Power Loss": {
+          "type": "integer",
+          "title": "Start up Automatically After a Power Failure",
+          "description": "If 1 (true), enables automatic restart after a power failure.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 30
+        },
+        "Dynamic Power Step": {
+          "type": "integer",
+          "title": "Dynamic Power Step",
+          "description": "Enables dynamic power stepping. May not be available on all systems.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 35
+        },
+        "Reduce Processor Speed": {
+          "type": "integer",
+          "title": "Reduce Processor Speed",
+          "description": "Enables reduced processor speed. May not be available on all systems.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 40
+        }
+      }
+    },
+    "com.apple.EnergySaver.portable.ACPower": {
+      "type": "object",
+      "title": "Portable AC Power Settings",
+      "description": "Energy Saver settings for laptops on AC power.",
+      "property_order": 20,
+      "properties": {
+        "Display Sleep Timer": {
+          "type": "integer",
+          "title": "Display Sleep Timer",
+          "description": "The display sleep time in minutes. A value of 0 means never.",
+          "property_order": 5
+        },
+        "System Sleep Timer": {
+          "type": "integer",
+          "title": "System Sleep Timer",
+          "description": "System sleep time in minutes. A value of 0 means never.",
+          "property_order": 10
+        },
+        "Disk Sleep Timer": {
+          "type": "integer",
+          "title": "Disk(s) Sleep Timer",
+          "default": 10,
+          "description": "The disk sleep time in minutes. A value of 0 means never.",
+          "property_order": 15
+        },
+        "Wake on LAN": {
+          "type": "integer",
+          "title": "Wake on LAN",
+          "description": "If 1 (true), enables Wake for network access.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 20
+        },
+        "Wake On Modem Ring": {
+          "type": "integer",
+          "title": "Wake On Modem Ring",
+          "description": "If 1 (true), enables Wake for modem ring.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 25
+        },
+        "Automatic Restart On Power Loss": {
+          "type": "integer",
+          "title": "Start up Automatically After a Power Failure",
+          "description": "If 1 (true), enables automatic restart after a power failure.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 30
+        },
+        "Dynamic Power Step": {
+          "type": "integer",
+          "title": "Dynamic Power Step",
+          "description": "Enables dynamic power stepping. May not be available on all systems.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 35
+        },
+        "Reduce Processor Speed": {
+          "type": "integer",
+          "title": "Reduce Processor Speed",
+          "description": "Enables reduced processor speed. May not be available on all systems.",
+          "enum": [0, 1],
+          "enum_titles": ["False", "True"],
+          "property_order": 40
+        }
+      }
+    },
+    "com.apple.EnergySaver.desktop.Schedule": {
+      "type": "object",
+      "title": "Power Schedule",
+      "description": "Schedule for automatically powering the computer on and off.",
+      "property_order": 25,
+      "properties": {
+        "RepeatingPowerOn": {
+          "type": "object",
+          "title": "Start up or Wake",
+          "description": "Schedule for turning the device on or waking it.",
+          "property_order": 5,
+          "properties": {
+            "eventtype": {
+              "type": "string",
+              "title": "Action",
+              "default": "wakepoweron",
+              "description": "The type of power-on action.",
+              "enum": ["wake", "poweron", "wakepoweron"],
+              "enum_titles": ["Wake Up", "Power On", "Wake Up/Power On"],
+              "property_order": 5
+            },
+            "weekdays": {
+              "type": "integer",
+              "title": "Days to Execute",
+              "default": 31,
+              "description": "Bitmask of days to run: Mon=1, Tue=2, Wed=4, Thu=8, Fri=16, Sat=32, Sun=64. Default 31 = Mon–Fri.",
+              "property_order": 10
+            },
+            "time": {
+              "type": "integer",
+              "title": "Time of Day",
+              "default": 0,
+              "description": "Time in minutes since midnight (e.g. 480 = 8:00 AM).",
+              "property_order": 15
+            }
+          }
+        },
+        "RepeatingPowerOff": {
+          "type": "object",
+          "title": "Shut Down, Sleep, or Restart",
+          "description": "Schedule for turning the device off.",
+          "property_order": 10,
+          "properties": {
+            "eventtype": {
+              "type": "string",
+              "title": "Action",
+              "description": "The type of power-off action.",
+              "enum": ["sleep", "shutdown", "restart"],
+              "enum_titles": ["Sleep", "Shut Down", "Restart"],
+              "property_order": 5
+            },
+            "weekdays": {
+              "type": "integer",
+              "title": "Days to Execute",
+              "default": 31,
+              "description": "Bitmask of days to run: Mon=1, Tue=2, Wed=4, Thu=8, Fri=16, Sat=32, Sun=64. Default 31 = Mon–Fri.",
+              "property_order": 10
+            },
+            "time": {
+              "type": "integer",
+              "title": "Time of Day",
+              "default": 0,
+              "description": "Time in minutes since midnight (e.g. 1080 = 6:00 PM).",
+              "property_order": 15
+            }
+          }
+        }
+      }
+    }
+  }
+}

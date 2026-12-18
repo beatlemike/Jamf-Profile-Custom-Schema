@@ -1,0 +1,38 @@
+{
+  "title": "Global Protect Welcome Screen Settings (com.paloaltonetworks.GlobalProtect.settings)",
+  "description": "Configures only the DisplayWelcome settings for Palo Alto GlobalProtect",
+  "properties": {
+    "DisplayWelcome": {
+      "type": "integer",
+      "title": "Display Welcome Screen (Global)",
+      "description": "0 = False (Disable), 1 = True (Enable)",
+      "property_order": 5,
+      "enum": [
+        0,
+        1
+      ],
+      "options": {
+        "enum_titles": [
+          "False (Disable)",
+          "True (Enable)"
+        ]
+      }
+    },
+    "DisplayWelcome_Portal": {
+      "type": "integer",
+      "title": "Display Welcome Screen (vpn.connect.example.com)",
+      "description": "0 = False (Disable), 1 = True (Enable) specifically for the connect portal.",
+      "property_order": 10,
+      "enum": [
+        0,
+        1
+      ],
+      "options": {
+        "enum_titles": [
+          "False (Disable)",
+          "True (Enable)"
+        ]
+      }
+    }
+  }
+}

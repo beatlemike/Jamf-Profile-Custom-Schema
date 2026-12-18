@@ -1,0 +1,95 @@
+{
+  "title": "Control Center (com.apple.controlcenter)",
+  "description": "Manages Control Center menu bar icon visibility",
+  "options": {
+    "remove_empty_properties": true
+  },
+  "properties": {
+    "WiFi": {
+      "title": "Wi-Fi Menu Bar Icon",
+      "description": "Controls Wi-Fi icon visibility in the menu bar",
+      "property_order": 10,
+      "type": "integer",
+      "enum": [2, 8, 18],
+      "options": {
+        "enum_titles": [
+          "Show in Menu Bar",
+          "Don't Show in Menu Bar",
+          "Show in Menu Bar (System Wide)"
+        ]
+      }
+    },
+    "Bluetooth": {
+      "title": "Bluetooth Menu Bar Icon",
+      "description": "Controls Bluetooth icon visibility in the menu bar",
+      "property_order": 20,
+      "type": "integer",
+      "enum": [2, 8, 18],
+      "options": {
+        "enum_titles": [
+          "Show in Menu Bar",
+          "Don't Show in Menu Bar",
+          "Show in Menu Bar (System Wide)"
+        ]
+      }
+    },
+    "Sound": {
+      "title": "Sound Menu Bar Icon",
+      "description": "Controls Sound icon visibility in the menu bar",
+      "property_order": 30,
+      "type": "integer",
+      "enum": [2, 8, 18],
+      "options": {
+        "enum_titles": [
+          "Show in Menu Bar",
+          "Don't Show in Menu Bar",
+          "Show in Menu Bar (System Wide)"
+        ]
+      }
+    },
+    "Battery": {
+      "title": "Battery Menu Bar Icon",
+      "description": "Controls Battery icon visibility in the menu bar",
+      "property_order": 40,
+      "type": "integer",
+      "enum": [2, 8, 18],
+      "options": {
+        "enum_titles": [
+          "Show in Menu Bar",
+          "Don't Show in Menu Bar",
+          "Show in Menu Bar (System Wide)"
+        ]
+      }
+    },
+    "FocusModes": {
+      "title": "Focus Modes Menu Bar Icon",
+      "description": "Controls Focus icon visibility in the menu bar",
+      "property_order": 50,
+      "type": "integer",
+      "enum": [2, 8, 16, 18],
+      "options": {
+        "enum_titles": [
+          "Show in Menu Bar",
+          "Don't Show in Menu Bar",
+          "Show When Active",
+          "Show in Menu Bar (System Wide)"
+        ]
+      }
+    },
+    "NowPlaying": {
+      "title": "Now Playing Menu Bar Icon",
+      "description": "Controls Now Playing icon visibility in the menu bar",
+      "property_order": 60,
+      "type": "integer",
+      "enum": [2, 8, 16, 18],
+      "options": {
+        "enum_titles": [
+          "Show in Menu Bar",
+          "Don't Show in Menu Bar",
+          "Show When Active",
+          "Show in Menu Bar (System Wide)"
+        ]
+      }
+    }
+  }
+}

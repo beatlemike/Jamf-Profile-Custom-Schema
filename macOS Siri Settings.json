@@ -1,0 +1,16 @@
+{
+  "title": "macOS Siri Settings",
+  "description": "com.apple.Siri",
+  "properties": {
+    "StatusMenuVisible": {
+      "type": "boolean",
+      "title": "Enable Status Menu",
+      "description": "Controls visibility of the Siri status menu item."
+    },
+    "UserHasDeclinedEnable": {
+      "type": "boolean",
+      "title": "User Has Declined Enable",
+      "description": "Indicates whether the user has declined to enable Siri."
+    }
+  }
+}
